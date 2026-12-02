@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 340">
+<rect x="40" y="30" width="420" height="270" rx="5" fill="#111117" stroke="#F4E500" stroke-opacity=".65"/>
+<path d="M40 70h420" stroke="#F4E500" stroke-opacity=".35"/>
+<circle cx="60" cy="50" r="4" fill="#F4E500"/><circle cx="76" cy="50" r="4" fill="#F4E500" opacity=".5"/><circle cx="92" cy="50" r="4" fill="#F4E500" opacity=".25"/>
+<rect x="65" y="95" width="110" height="75" fill="#F4E500" opacity=".1" stroke="#F4E500" stroke-opacity=".7"/>
+<rect x="190" y="95" width="110" height="75" fill="#F4E500" opacity=".06" stroke="#F4E500" stroke-opacity=".5"/>
+<rect x="315" y="95" width="120" height="75" fill="#F4E500" opacity=".1" stroke="#F4E500" stroke-opacity=".7"/>
+<path d="M78 145l20-25 18 13 23-27 22 31" fill="none" stroke="#F4E500" stroke-width="3"/>
+<path d="M205 145h75M205 130h48M205 115h62" stroke="#F4E500" stroke-width="4" opacity=".7"/>
+<circle cx="375" cy="130" r="24" fill="none" stroke="#F4E500" stroke-width="7" stroke-dasharray="100 50"/>
+<rect x="65" y="190" width="370" height="82" fill="#09090D" stroke="#34333B"/>
+<path d="M85 245h45l20-30 30 20 25-12 30 18 25-35 35 22 30-8 25 15 30-28" fill="none" stroke="#F4E500" stroke-width="2"/>
+<g fill="#F4E500" font-family="Arial" font-size="10" letter-spacing="2"><text x="65" y="88">SKILLCONNECT / OVERVIEW</text><text x="65" y="290">LIVE NETWORK ACTIVITY</text></g>
+</svg>

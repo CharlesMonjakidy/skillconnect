@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="OpenCraft 601 — La plateforme qui connecte les talents aux opportunités.">
+    <meta name="theme-color" content="#09090D">
+    <title>OpenCraft 601 — Le réseau des compétences</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/images/icon-192.png">
+    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="OpenCraft">
+</head>
+<body>
+    <section class="ecran-authentification" id="ecranAuthentification">
+        <div class="authentification-fond"></div>
+        <div class="authentification-boite">
+            <a class="logo logo-authentification" href="#">
+                <span class="logo-symbole">&lt;</span> SKILL<span class="logo-accent">601</span> <span class="logo-symbole">/&gt;</span>
+            </a>
+            <p class="surtitre"><span></span> // LE RÉSEAU DES COMPÉTENCES</p>
+            <h1>TON TALENT.<br><span>TES OPPORTUNITÉS.</span></h1>
+            <p class="authentification-description">Connecte tes compétences au monde qui en a besoin.</p>
+
+            <div class="authentification-onglets">
+                <button class="onglet-authentification actif" id="ongletConnexion" type="button">Connexion</button>
+                <button class="onglet-authentification" id="ongletInscription" type="button">Créer un compte</button>
+            </div>
+
+            <button class="bouton-installation" id="boutonInstallerAuth" type="button">＋ Installer OpenCraft</button>
+            <form class="formulaire-authentification" id="formulaireConnexion">
+                <label for="emailConnexion">Adresse e-mail</label>
+                <input id="emailConnexion" type="email" placeholder="exemple@email.com" autocomplete="email" required>
+                <label for="motDePasseConnexion">Mot de passe</label>
+                <input id="motDePasseConnexion" type="password" placeholder="Ton mot de passe" autocomplete="current-password" required>
+                <button class="bouton bouton-principal bouton-large" type="submit">ENTRER DANS OpenCraft <span>↗</span></button>
+                <p class="message-formulaire" id="messageConnexion"></p>
+            </form>
+
+            <form class="formulaire-authentification cache" id="formulaireInscription">
+                <label for="nomInscription">Nom complet</label>
+                <input id="nomInscription" type="text" placeholder="Ton nom et prénom" autocomplete="name" required>
+                <label for="emailInscription">Adresse e-mail</label>
+                <input id="emailInscription" type="email" placeholder="exemple@email.com" autocomplete="email" required>
+                <label for="motDePasseInscription">Mot de passe (6 caractères minimum)</label>
+                <input id="motDePasseInscription" type="password" minlength="6" placeholder="Créer un mot de passe" autocomplete="new-password" required>
+                <label for="roleInscription">Je souhaite</label>
+                <select id="roleInscription">
+                    <option value="prestataire">Proposer mes compétences</option>
+                    <option value="client">Trouver un talent / un service</option>
+                </select>
+                <button class="bouton bouton-principal bouton-large" type="submit">CRÉER MON COMPTE <span>↗</span></button>
+                <p class="message-formulaire" id="messageInscription"></p>
+            </form>
+            <p class="note-locale">MODE LOCAL • DONNÉES ENREGISTRÉES SUR CET APPAREIL</p>
+        </div>
+        <div class="authentification-visuel">
+            <img src="assets/images/illustration-talents.svg" alt="Illustration de talents connectés">
+            <div class="visuel-legende"><span class="point-lumineux"></span> CONNECTER LES TALENTS. CRÉER L'AVENIR.</div>
+        </div>
+    </section>
+
+    <div class="application cache" id="application">
+        <aside class="barre-laterale" id="barreLaterale">
+            <a class="logo logo-menu" href="#">
+                <span class="logo-symbole">&lt;</span> SKILL<span class="logo-accent">601</span> <span class="logo-symbole">/&gt;</span>
+            </a>
+            <div class="profil-miniature">
+                <div class="avatar" id="avatarMenu">CA</div>
+                <div>
+                    <strong id="nomMenu">Utilisateur</strong>
+                    <span id="roleMenu">Membre OpenCraft</span>
+                </div>
+            </div>
+            <p class="menu-titre">ESPACE DE TRAVAIL</p>
+            <nav class="navigation">
+                <button class="lien-navigation actif" data-page="accueil" type="button"><img src="assets/icones/accueil.svg" alt="">Accueil</button>
+                <button class="lien-navigation" data-page="missions" type="button"><img src="assets/icones/mallette.svg" alt="">Missions <span class="compteur-menu" id="compteurMissions">0</span></button>
+                <button class="lien-navigation" data-page="talents" type="button"><img src="assets/icones/utilisateurs.svg" alt="">Talents</button>
+                <button class="lien-navigation" data-page="profil" type="button"><img src="assets/icones/profil.svg" alt="">Mon profil</button>
+                <button class="lien-navigation" data-page="portfolio" type="button"><img src="assets/icones/portfolio.svg" alt="">Portfolio</button>
+                <button class="lien-navigation" data-page="messages" type="button"><img src="assets/icones/message.svg" alt="">Messagerie <span class="point-menu"></span></button>
+                <button class="lien-navigation" data-page="candidatures" type="button"><img src="assets/icones/document.svg" alt="">Candidatures</button>
+            </nav>
+            <div class="menu-bas">
+                <div class="carte-conseil">
+                    <span class="conseil-icone">✦</span>
+                    <strong>Fais briller ton talent.</strong>
+                    <p>Complète ton profil pour attirer plus d'opportunités.</p>
+                    <button class="texte-bouton" data-page="profil" type="button">Compléter mon profil ↗</button>
+                </div>
+                <button class="lien-navigation bouton-deconnexion" id="boutonDeconnexion" type="button"><img src="assets/icones/sortie.svg" alt="">Déconnexion</button>
+            </div>
+        </aside>
+
+        <main class="contenu-principal">
+            <header class="entete">
+                <button class="bouton-menu-mobile" id="boutonMenuMobile" type="button" aria-label="Ouvrir le menu">☰</button>
+                <div class="fil-ariane"><span>OpenCraft</span> / <strong id="titreEntete">ACCUEIL</strong></div>
+                <div class="entete-actions">
+                    <button class="bouton-installation bouton-installation-entete" id="boutonInstallerApp" type="button">＋ Installer</button>
+                    <span class="statut-en-ligne"><i></i> EN LIGNE</span>
+                    <div class="avatar avatar-entete" id="avatarEntete">CA</div>
+                </div>
+            </header>
+
+            <section class="page active" id="pageAccueil">
+                <div class="banniere-accueil">
+                    <div class="banniere-contenu">
+                        <p class="surtitre"><span></span> // TON ESPACE PROFESSIONNEL</p>
+                        <h1>BIENVENUE,<br><span id="prenomAccueil">TALENT.</span></h1>
+                        <p>Les bonnes compétences méritent les bonnes opportunités. Fais le prochain pas.</p>
+                        <button class="bouton bouton-principal" data-page="missions" type="button">EXPLORER LES MISSIONS <span>↗</span></button>
+                    </div>
+                    <img class="banniere-image" src="assets/images/illustration-tableau.svg" alt="Illustration du réseau OpenCraft">
+                    <div class="banniere-numero">601<span> / MG</span></div>
+                </div>
+
+                <div class="titre-section">
+                    <div><p class="surtitre"><span></span> // VUE D'ENSEMBLE</p><h2>TON TABLEAU DE BORD</h2></div>
+                    <span class="date-tableau" id="dateTableau"></span>
+                </div>
+                <div class="grille-statistiques">
+                    <article class="carte-statistique"><span class="statistique-icone">↗</span><p>MISSIONS DISPONIBLES</p><strong id="statMissions">0</strong><small>Opportunités à explorer</small></article>
+                    <article class="carte-statistique"><span class="statistique-icone">◎</span><p>TALENTS INSCRITS</p><strong id="statTalents">0</strong><small>Compétences à découvrir</small></article>
+                    <article class="carte-statistique"><span class="statistique-icone">▤</span><p>MES CANDIDATURES</p><strong id="statCandidatures">0</strong><small>Suivi de tes demandes</small></article>
+                    <article class="carte-statistique"><span class="statistique-icone">✦</span><p>PROFIL</p><strong id="statProfil">À FAIRE</strong><small>Fais bonne impression</small></article>
+                </div>
+
+                <div class="grille-accueil">
+                    <section class="bloc-contenu">
+                        <div class="entete-bloc"><div><p class="surtitre"><span></span> // OPPORTUNITÉS</p><h3>MISSIONS RÉCENTES</h3></div><button class="lien-texte" data-page="missions" type="button">Tout voir ↗</button></div>
+                        <div class="liste-missions" id="missionsAccueil"></div>
+                    </section>
+                    <section class="bloc-contenu bloc-activite">
+                        <div class="entete-bloc"><div><p class="surtitre"><span></span> // TON ESPACE</p><h3>ACTIVITÉ RÉCENTE</h3></div></div>
+                        <div id="activiteRecente" class="activite-recente"><span class="activite-point"></span><p>Bienvenue sur OpenCraft 601. Ton espace est prêt !</p></div>
+                        <div class="carte-profil-conseil">
+                            <img src="assets/images/illustration-profil.svg" alt="">
+                            <div><strong>Un profil complet attire plus de clients.</strong><p>Ajoute tes compétences et présente tes réalisations.</p></div>
+                            <button class="bouton bouton-contour" data-page="profil" type="button">MON PROFIL ↗</button>
+                        </div>
+                    </section>
+                </div>
+            </section>
+
+            <section class="page" id="pageMissions">
+                <div class="titre-page"><p class="surtitre"><span></span> // OPPORTUNITÉS</p><h1>EXPLORER LES <span>MISSIONS</span></h1><p>Découvre des projets et propose tes compétences.</p></div>
+                <div class="barre-outils"><input id="rechercheMission" type="search" placeholder="Rechercher une mission..."><select id="filtreCategorie"><option value="toutes">Toutes les catégories</option><option>Développement web</option><option>Design graphique</option><option>Marketing digital</option><option>Photographie</option><option>Rédaction</option><option>Autre</option></select><button class="bouton bouton-principal" id="boutonNouvelleMission" type="button">+ PUBLIER UNE MISSION</button></div>
+                <div class="grille-cartes" id="listeToutesMissions"></div>
+                <div class="etat-vide cache" id="aucuneMission">Aucune mission trouvée. Essaie une autre recherche.</div>
+            </section>
+
+            <section class="page" id="pageTalents">
+                <div class="titre-page"><p class="surtitre"><span></span> // COMMUNAUTÉ</p><h1>TROUVE TON <span>TALENT</span></h1><p>Des profils, des idées et des compétences à portée de main.</p></div>
+                <div class="barre-outils"><input id="rechercheTalent" type="search" placeholder="Nom ou compétence..."><select id="filtreTalent"><option value="tous">Tous les profils</option><option value="prestataire">Prestataires</option><option value="client">Clients</option></select></div>
+                <div class="grille-cartes grille-talents" id="listeTalents"></div>
+            </section>
+
+            <section class="page" id="pageProfil">
+                <div class="titre-page"><p class="surtitre"><span></span> // IDENTITÉ PROFESSIONNELLE</p><h1>MON <span>PROFIL</span></h1><p>Présente-toi et donne envie de travailler avec toi.</p></div>
+                <form class="formulaire-profil bloc-contenu" id="formulaireProfil">
+                    <div class="profil-photo-zone">
+                        <div class="profil-photo-apercu" id="apercuPhotoProfil">OC</div>
+                        <div class="champ">
+                            <label for="profilPhoto">Photo de profil</label>
+                            <input id="profilPhoto" type="file" accept="image/*">
+                            <small>Choisis une photo depuis ton appareil. Elle sera enregistrée sur cet appareil.</small>
+                        </div>
+                    </div>
+                    <div class="formulaire-grille">
+                        <div class="champ"><label for="profilNom">Nom complet</label><input id="profilNom" type="text" required></div>
+                        <div class="champ"><label for="profilVille">Ville</label><input id="profilVille" type="text" placeholder="Toliara, Madagascar"></div>
+                        <div class="champ"><label for="profilMetier">Métier / spécialité</label><input id="profilMetier" type="text" placeholder="Développeur web"></div>
+                        <div class="champ"><label for="profilTarif">Tarif indicatif (Ar)</label><input id="profilTarif" type="number" min="0" placeholder="50000"></div>
+                        <div class="champ champ-large"><label for="profilCompetences">Compétences (séparées par des virgules)</label><input id="profilCompetences" type="text" placeholder="HTML, CSS, JavaScript..."></div>
+                        <div class="champ champ-large"><label for="profilDescription">À propos de moi</label><textarea id="profilDescription" rows="5" placeholder="Présente ton parcours, tes forces et tes objectifs..."></textarea></div>
+                    </div>
+                    <button class="bouton bouton-principal" type="submit">ENREGISTRER MON PROFIL ↗</button>
+                    <p class="message-formulaire" id="messageProfil"></p>
+                </form>
+            </section>
+
+            <section class="page" id="pagePortfolio">
+                <div class="titre-page"><p class="surtitre"><span></span> // MES RÉALISATIONS</p><h1>MON <span>PORTFOLIO</span></h1><p>Montre concrètement ce que tu sais faire.</p></div>
+                <form class="bloc-contenu formulaire-portfolio" id="formulairePortfolio">
+                    <h3>AJOUTER UNE RÉALISATION</h3>
+                    <div class="formulaire-grille">
+                        <div class="champ"><label for="portfolioTitre">Titre du projet</label><input id="portfolioTitre" type="text" placeholder="Mon projet..." required></div>
+                        <div class="champ"><label for="portfolioCategorie">Catégorie</label><input id="portfolioCategorie" type="text" placeholder="Développement web"></div>
+                        <div class="champ champ-large"><label for="portfolioLien">Lien du projet (facultatif)</label><input id="portfolioLien" type="url" placeholder="https://..."></div>
+                        <div class="champ champ-large"><label for="portfolioDescription">Description</label><textarea id="portfolioDescription" rows="3" placeholder="Décris brièvement ton travail..."></textarea></div>
+                    </div>
+                    <button class="bouton bouton-principal" type="submit">AJOUTER AU PORTFOLIO +</button>
+                </form>
+                <div class="grille-cartes portfolio-cartes" id="listePortfolio"></div>
+            </section>
+
+            <section class="page" id="pageMessages">
+                <div class="titre-page"><p class="surtitre"><span></span> // COMMUNICATION</p><h1>MA <span>MESSAGERIE</span></h1><p>Échange avec la communauté OpenCraft.</p></div>
+                <div class="bloc-contenu messagerie">
+                    <div class="liste-conversations"><h3>CONVERSATIONS</h3><div id="listeConversations"></div></div>
+                    <div class="zone-discussion"><div class="discussion-entete"><div class="avatar">SC</div><div><strong>Communauté OpenCraft</strong><span>Messagerie locale de démonstration</span></div></div><div class="messages-discussion" id="messagesDiscussion"><p class="message-systeme">Sélectionne une conversation ou envoie un premier message.</p></div><form class="formulaire-message" id="formulaireMessage"><input id="texteMessage" type="text" placeholder="Écris ton message..." required><button class="bouton bouton-principal" type="submit">ENVOYER ↗</button></form></div>
+                </div>
+                <p class="note-locale">La messagerie est une démonstration locale : les messages sont stockés sur cet appareil.</p>
+            </section>
+
+            <section class="page" id="pageCandidatures">
+                <div class="titre-page"><p class="surtitre"><span></span> // SUIVI PROFESSIONNEL</p><h1>MES <span>CANDIDATURES</span></h1><p>Retrouve ici les missions auxquelles tu as postulé.</p></div>
+                <div class="bloc-contenu"><div class="liste-candidatures" id="listeCandidatures"></div></div>
+            </section>
+
+            <footer class="pied-page"><span>OpenCraft 601</span><span>CONNECTER LES TALENTS. CRÉER L'AVENIR.</span><span>© 2026</span></footer>
+        </main>
+    </div>
+
+    <div class="fenetre-modale cache" id="fenetreNouvelleMission">
+        <div class="fond-modale" id="fondModale"></div>
+        <form class="contenu-modale" id="formulaireMission">
+            <button class="fermer-modale" id="fermerModale" type="button" aria-label="Fermer">×</button>
+            <p class="surtitre"><span></span> // NOUVELLE OPPORTUNITÉ</p>
+            <h2>PUBLIER UNE <span>MISSION</span></h2>
+            <div class="champ"><label for="missionTitre">Titre de la mission</label><input id="missionTitre" type="text" placeholder="Ex. Créer un site vitrine" required></div>
+            <div class="formulaire-grille">
+                <div class="champ"><label for="missionCategorie">Catégorie</label><select id="missionCategorie"><option>Développement web</option><option>Design graphique</option><option>Marketing digital</option><option>Photographie</option><option>Rédaction</option><option>Autre</option></select></div>
+                <div class="champ"><label for="missionBudget">Budget (Ar)</label><input id="missionBudget" type="number" min="0" placeholder="100000"></div>
+            </div>
+            <div class="champ"><label for="missionDescription">Description</label><textarea id="missionDescription" rows="4" placeholder="Explique le besoin, les objectifs et le délai..." required></textarea></div>
+            <button class="bouton bouton-principal bouton-large" type="submit">PUBLIER LA MISSION ↗</button>
+            <p class="message-formulaire" id="messageMission"></p>
+        </form>
+    </div>
+    <div class="notification" id="notification"></div>
+    <script src="app.js"></script>
+</body>
+</html>

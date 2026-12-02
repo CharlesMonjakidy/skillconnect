@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 500">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F4E500" stop-opacity=".22"/><stop offset="1" stop-color="#F4E500" stop-opacity="0"/></linearGradient></defs>
+<circle cx="310" cy="245" r="190" fill="url(#g)" stroke="#F4E500" stroke-opacity=".4" stroke-dasharray="5 10"/>
+<circle cx="310" cy="245" r="130" fill="none" stroke="#F4E500" stroke-opacity=".25"/>
+<path d="M100 245h420M310 40v410" stroke="#F4E500" stroke-opacity=".13"/>
+<g fill="#111117" stroke="#F4E500" stroke-width="2"><rect x="220" y="125" width="180" height="230" rx="5"/><rect x="70" y="190" width="130" height="115" rx="4"/><rect x="420" y="190" width="130" height="115" rx="4"/></g>
+<g fill="#F4E500"><circle cx="310" cy="190" r="30"/><path d="M250 290q10-65 60-65t60 65z"/><circle cx="135" cy="225" r="17"/><path d="M100 280q6-40 35-40t35 40z"/><circle cx="485" cy="225" r="17"/><path d="M450 280q6-40 35-40t35 40z"/></g>
+<g fill="none" stroke="#F4E500" stroke-width="2"><path d="M200 245h20M400 245h20M310 90v35M310 355v35"/><circle cx="310" cy="245" r="8"/></g>
+<g fill="#F4F4F4" font-family="Arial" font-size="12" letter-spacing="2"><text x="250" y="330">TALENT 001</text><text x="83" y="170">DESIGN</text><text x="447" y="170">CODE</text></g>
+</svg>
